@@ -24,8 +24,8 @@ import ManageProducts from '../pages/dashboard/admin/manageProduct/ManageProduct
 import { UpdateProduct } from '../pages/dashboard/admin/manageProduct/UpdateProduct';
 import About from '../pages/about/About';
 import Blog from '../pages/blog/Blog';
-import PrivacyPolicy from '../pages/ptovacyPolicy/PrivacyPolicy';
-import { FAQ } from '../pages/faq/FAQ ';
+import PrivacyPolicy from '../pages/privacyPolicy/PrivacyPolicy.jsx';
+import { FAQ } from '../pages/faq/FAQ.jsx';
 import Pages from '../pages/Pages';
 import Contact from '../componennts/Contact';
 
@@ -61,16 +61,16 @@ const router = createBrowserRouter([
 },
 {
   path: '/pages/faq',
-  element: <FAQ />
+  element: <FAQ/>
 },
 {
   path: '/pages/blog',
-  element: <Blog />
+  element: <Blog/>
 },
 
 {
   path: '/pages/privacyPolicy',
-  element: <PrivacyPolicy />
+  element: <PrivacyPolicy/>
 },
 {
     path: "/contact",
