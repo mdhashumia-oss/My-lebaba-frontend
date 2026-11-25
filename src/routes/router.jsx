@@ -11,7 +11,7 @@ import PaymentSuccess from '../componennts/PaymentSuccess';
 import DashboardLayout from '../pages/dashboard/DashboardLayout';
 import PrivateRoute from './PrivateRoute';
 import UserDMain from '../pages/dashboard/user/dashboard/UserDMain';
-import UserOrders from '../pages/dashboard/user/orders/userOrders';
+import UserOrders from '../pages/dashboard/user/orders/UserOrders.jsx';
 import OrderDetail from '../pages/dashboard/user/orders/OrderDetail';
 import UserPayments from '../pages/dashboard/user/payments/UserPayments';
 import UserReviews from '../pages/dashboard/user/reviews/UserReviews';
