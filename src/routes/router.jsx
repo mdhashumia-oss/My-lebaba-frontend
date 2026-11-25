@@ -1,33 +1,39 @@
 import { createBrowserRouter } from 'react-router-dom'
-import App from '../App'
-import Home from '../pages/home/Home.jsx';
-import ShopPage from '../pages/shop/ShopPage';
-import CategoryPage from '../pages/category/CategoryPage';
-import ErrorPage from '../componennts/ErrorPage';
-import Login from '../componennts/Login';
-import Register from '../componennts/Register';
-import SingleProduct from '../pages/shop/productDetails/SingleProduct';
-import PaymentSuccess from '../componennts/PaymentSuccess';
-import DashboardLayout from '../pages/dashboard/DashboardLayout';
-import PrivateRoute from './PrivateRoute';
-import UserDMain from '../pages/dashboard/user/dashboard/UserDMain';
-import UserOrders from '../pages/dashboard/user/orders/UserOrders.jsx';
-import OrderDetail from '../pages/dashboard/user/orders/OrderDetail';
-import UserPayments from '../pages/dashboard/user/payments/UserPayments';
-import UserReviews from '../pages/dashboard/user/reviews/UserReviews';
-import UserProfile from '../pages/dashboard/user/profile/UserProfile';
-import AdminDMain from '../pages/dashboard/admin/dashboard/AdminDMain';
-import ManageUsers from '../pages/dashboard/admin/users/ManageUsers'
-import ManageOrders from '../pages/dashboard/admin/orders/ManageOrders';
-import AddProduct from '../pages/dashboard/admin/addProduct/AddProduct';
-import ManageProducts from '../pages/dashboard/admin/manageProduct/ManageProducts';
-import { UpdateProduct } from '../pages/dashboard/admin/manageProduct/UpdateProduct';
-import About from '../pages/about/About';
-import Blog from '../pages/blog/Blog';
-import PrivacyPolicy from '../pages/privacyPolicy/PrivacyPolicy.jsx';
-import { FAQ } from '../pages/faq/FAQ.jsx';
-import Pages from '../pages/Pages';
-import Contact from '../componennts/Contact';
+import App from '../App.jsx'
+
+import Home from '../pages/home/Home.jsx'
+import ShopPage from '../pages/shop/ShopPage.jsx'
+import CategoryPage from '../pages/category/CategoryPage.jsx'
+
+import ErrorPage from '../componennts/ErrorPage.jsx'
+import Login from '../componennts/Login.jsx'
+import Register from '../componennts/Register.jsx'
+import SingleProduct from '../pages/shop/productDetails/SingleProduct.jsx'
+import PaymentSuccess from '../componennts/PaymentSuccess.jsx'
+
+import DashboardLayout from '../pages/dashboard/DashboardLayout.jsx'
+import PrivateRoute from './PrivateRoute.jsx'
+
+import UserDMain from '../pages/dashboard/user/dashboard/UserDMain.jsx'
+import UserOrders from '../pages/dashboard/user/orders/UserOrders.jsx'
+import OrderDetail from '../pages/dashboard/user/orders/OrderDetail.jsx'
+import UserPayments from '../pages/dashboard/user/payments/UserPayments.jsx'
+import UserReviews from '../pages/dashboard/user/reviews/UserReviews.jsx'
+import UserProfile from '../pages/dashboard/user/profile/UserProfile.jsx'
+
+import AdminDMain from '../pages/dashboard/admin/dashboard/AdminDMain.jsx'
+import ManageUsers from '../pages/dashboard/admin/users/ManageUsers.jsx'
+import ManageOrders from '../pages/dashboard/admin/orders/ManageOrders.jsx'
+import AddProduct from '../pages/dashboard/admin/addProduct/AddProduct.jsx'
+import ManageProducts from '../pages/dashboard/admin/manageProduct/ManageProducts.jsx'
+import { UpdateProduct } from '../pages/dashboard/admin/manageProduct/UpdateProduct.jsx'
+
+import About from '../pages/about/About.jsx'
+import Blog from '../pages/blog/Blog.jsx'
+import PrivacyPolicy from '../pages/privacyPolicy/PrivacyPolicy.jsx'
+import { FAQ } from '../pages/faq/FAQ.jsx'
+import Pages from '../pages/Pages.jsx'
+import Contact from '../componennts/Contact.jsx'
 
 
 
