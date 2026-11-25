@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import TextInput from './TextInput'
-import SelectInput from './selectInput'
+import SelectInput from './selectInput.jsx'
 import { UploadImage } from './UploadImage'
 import { useAddProductsMutation } from '../../../../redux/features/products/productsApi'
 import { useSelector } from 'react-redux'
